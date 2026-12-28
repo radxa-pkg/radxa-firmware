@@ -15,13 +15,13 @@ jobs:
       with:
         fetch-depth: 0
     - name: "Install Nix"
-      uses: "cachix/install-nix-action@v31"
+      uses: "cachix/install-nix-action@v32"
     - name: "Use cachix"
-      uses: "cachix/cachix-action@v17"
+      uses: "cachix/cachix-action@v18"
       with:
         name: "devenv"
     - name: "Install devenv.sh"
-      run: "nix profile install nixpkgs#devenv"
+      run: "nix profile add github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c#devenv"
     - name: "Build"
       run: |
         devenv shell mdbook build
