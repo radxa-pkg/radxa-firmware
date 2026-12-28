@@ -1,3 +1,13 @@
+radxa-firmware (0.2.45) noble; urgency=medium
+
+  [ Jiali Chen ]
+  * feat: radxa-firmware: add Mali-G310 CSF firmware
+
+  [ Stephen Chen ]
+  * fix: radxa-firmware: fix as22x1x fw path
+
+ -- "Radxa Computer (Shenzhen) Co., Ltd." <dev@radxa.com>  Mon, 28 Dec 2026 06:59:56 +0000
+
 radxa-firmware (0.2.44) noble; urgency=medium
 
   [ Chongbiao Chen ]
